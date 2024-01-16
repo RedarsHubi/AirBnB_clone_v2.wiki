@@ -12,4 +12,5 @@ Welcome to the AirBnB_clone_v2 wiki!
 In SQLAlchemy, the default parameter is used to provide a default value for a column when no value is explicitly set during object creation. In your case, when you create a new instance of BaseModel, SQLAlchemy should automatically handle the default values for created_at and updated_at.
 Therefore, you can simplify your __init__ method by removing the redundant assignments for these attributes. 
 
-2. 
+2. db Storage
+3. file Storage
